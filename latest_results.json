@@ -1,5 +1,5 @@
 {
-  "last_updated": "01 Jan 2027, 06:58 AM",
+  "last_updated": "02 Jan 2027, 12:08 AM",
   "data": [
     {
       "ticker": "20MICRONS",
@@ -92165,6 +92165,6689 @@
           "metric": "3.22% (\u20b99 Cr)",
           "threshold": "< 33.0%",
           "status": true
+        }
+      }
+    },
+    {
+      "ticker": "SURYALA",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 152.35,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "3.02% (\u20b915 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "18.42%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "81.57%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-141 Cr | MCap: \u20b9152 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "6.96% (\u20b931 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "SURYALAXMI",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 98.16,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.22% (\u20b92 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "41.04%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "65.82%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-452 Cr | MCap: \u20b998 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "1.63% (\u20b912 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "SURYODAY",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 1324.05,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "N/A",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "N/A",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "N/A",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "N/A",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "N/A",
+          "threshold": "Net Liquid < MCap",
+          "status": false
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "N/A",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "SUTLEJTEX",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 515.98,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.27% (\u20b97 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "45.39%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "72.44%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-1,217 Cr | MCap: \u20b9516 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "1.22% (\u20b925 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "SUVIDHAA",
+      "bse_code": "N/A",
+      "sector": "Technology",
+      "market_cap_cr": 29.43,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "3.86% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "2.05%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "3.31%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-33 Cr | MCap: \u20b929 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "44.35% (\u20b928 Cr)",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "SVPGLOB",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 39.34,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "13.09% (\u20b91 Cr)",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "100.74%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "55.94%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-3,478 Cr | MCap: \u20b939 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "1.93% (\u20b954 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "SWARAJENG",
+      "bse_code": "N/A",
+      "sector": "Industrials",
+      "market_cap_cr": 4241.88,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.82% (\u20b916 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "0.26%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "30.34%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-176 Cr | MCap: \u20b94,242 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "15.72% (\u20b9122 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "SYNCOMF",
+      "bse_code": "N/A",
+      "sector": "Healthcare",
+      "market_cap_cr": 2924.34,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.59% (\u20b93 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "0.28%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "28.94%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-6 Cr | MCap: \u20b92,924 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "23.37% (\u20b9125 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "SYSTMTXC",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 1377.72,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "10.16% (\u20b915 Cr)",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "6.77%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "8.99%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b945 Cr | MCap: \u20b91,378 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "25.68% (\u20b9112 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TAALTECH",
+      "bse_code": "N/A",
+      "sector": "Industrials",
+      "market_cap_cr": 1263.52,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "3.28% (\u20b96 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "0.34%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "1.23%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9129 Cr | MCap: \u20b91,264 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "56.84% (\u20b9154 Cr)",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "TAINWALCHM",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 179.14,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "5.45% (\u20b91 Cr)",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "0.00%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "1.84%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-15 Cr | MCap: \u20b9179 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "97.13% (\u20b9182 Cr)",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "TAJGVK",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 1865.68,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "1.36% (\u20b97 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "7.20%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "124.12%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-212 Cr | MCap: \u20b91,866 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "6.52% (\u20b9116 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TAKE",
+      "bse_code": "N/A",
+      "sector": "Healthcare",
+      "market_cap_cr": 157.25,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "3.21% (\u20b92 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "0.00%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "0.00%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b913 Cr | MCap: \u20b9157 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "74.33% (\u20b927 Cr)",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "TAMBOLIIN",
+      "bse_code": "N/A",
+      "sector": "Industrials",
+      "market_cap_cr": 298.1,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.00% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "1.80%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "67.37%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b93 Cr | MCap: \u20b9298 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "16.31% (\u20b922 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TARACHAND",
+      "bse_code": "N/A",
+      "sector": "Industrials",
+      "market_cap_cr": 355.5,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.64% (\u20b92 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "26.81%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "68.88%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-340 Cr | MCap: \u20b9356 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "3.69% (\u20b919 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TARAPUR",
+      "bse_code": "N/A",
+      "sector": "Industrials",
+      "market_cap_cr": 22.31,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "N/A",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "N/A",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "N/A",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "N/A",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "N/A",
+          "threshold": "Net Liquid < MCap",
+          "status": false
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "N/A",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "TARMAT",
+      "bse_code": "N/A",
+      "sector": "Industrials",
+      "market_cap_cr": 129.33,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.41% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "5.76%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "38.17%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-59 Cr | MCap: \u20b9129 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "1.85% (\u20b95 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TASTYBITE",
+      "bse_code": "N/A",
+      "sector": "Consumer Defensive",
+      "market_cap_cr": 2438.98,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.37% (\u20b92 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "8.82%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "69.78%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-106 Cr | MCap: \u20b92,439 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "1.43% (\u20b97 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TATACAP",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 144484.98,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "2.04% (\u20b9642 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "78.40%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "0.95%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-231,960 Cr | MCap: \u20b9144,485 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "3.94% (\u20b911,458 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TATAINVEST",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 28290.36,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "9.45% (\u20b938 Cr)",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "0.00%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "0.09%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-3,431 Cr | MCap: \u20b928,290 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "96.55% (\u20b931,527 Cr)",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "TCIFINANCE",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 16.32,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "N/A",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "N/A",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "N/A",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "N/A",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "N/A",
+          "threshold": "Net Liquid < MCap",
+          "status": false
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "N/A",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "TCPLPACK",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 4411.32,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.06% (\u20b91 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "36.94%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "68.43%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-980 Cr | MCap: \u20b94,411 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "0.55% (\u20b99 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TEAMGTY",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 179.6,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "25.16% (\u20b91 Cr)",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "0.00%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "0.07%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b99 Cr | MCap: \u20b9180 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "32.07% (\u20b916 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TECHNVISN",
+      "bse_code": "N/A",
+      "sector": "Technology",
+      "market_cap_cr": 2294.2,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.68% (\u20b92 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "9.78%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "27.04%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-157 Cr | MCap: \u20b92,294 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "14.97% (\u20b930 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TECILCHEM",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 18.47,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "N/A",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "N/A",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "N/A",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "N/A",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "N/A",
+          "threshold": "Net Liquid < MCap",
+          "status": false
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "N/A",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "TEMBO",
+      "bse_code": "N/A",
+      "sector": "Industrials",
+      "market_cap_cr": 987.5,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.68% (\u20b98 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "29.53%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "28.36%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-698 Cr | MCap: \u20b9988 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "4.13% (\u20b954 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TERASOFT",
+      "bse_code": "N/A",
+      "sector": "Technology",
+      "market_cap_cr": 290.3,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.19% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "12.12%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "8.77%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-179 Cr | MCap: \u20b9290 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "31.07% (\u20b9101 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TEXMOPIPES",
+      "bse_code": "N/A",
+      "sector": "Industrials",
+      "market_cap_cr": 123.27,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "1.15% (\u20b94 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "14.59%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "57.41%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-137 Cr | MCap: \u20b9123 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "1.41% (\u20b95 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TFCILTD",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 4162.63,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "2.34% (\u20b96 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "44.68%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "0.55%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-919 Cr | MCap: \u20b94,163 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "10.93% (\u20b9264 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TFL",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 59.91,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "12.72% (\u20b92 Cr)",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "47.95%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "12.02%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-29 Cr | MCap: \u20b960 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "23.67% (\u20b915 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TGBHOTELS",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 22.67,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "1.56% (\u20b91 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "11.09%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "19.38%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-34 Cr | MCap: \u20b923 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "0.00% (\u20b90 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "THACKER",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 106.38,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "56.82% (\u20b91 Cr)",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "0.05%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "7.65%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-1 Cr | MCap: \u20b9106 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "6.42% (\u20b911 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "THAKDEV",
+      "bse_code": "N/A",
+      "sector": "Real Estate",
+      "market_cap_cr": 107.04,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "13.33% (\u20b95 Cr)",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "8.04%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "44.98%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-45 Cr | MCap: \u20b9107 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "5.61% (\u20b912 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "THANGAMAYL",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 10580.63,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.14% (\u20b912 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "23.90%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "85.21%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-2,083 Cr | MCap: \u20b910,581 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "5.18% (\u20b9198 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "THEINVEST",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 430.63,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "6.06% (\u20b917 Cr)",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "5.60%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "1.42%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-73 Cr | MCap: \u20b9431 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "27.27% (\u20b9272 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "THELEELA",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 26299.18,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "4.05% (\u20b962 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "20.29%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "91.19%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-2,323 Cr | MCap: \u20b926,299 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "0.86% (\u20b977 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "THERMAX",
+      "bse_code": "N/A",
+      "sector": "Industrials",
+      "market_cap_cr": 28980.0,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "1.03% (\u20b9110 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "17.86%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "43.45%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-5,242 Cr | MCap: \u20b928,980 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "18.45% (\u20b92,450 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "THOMASCOTT",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 473.83,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.01% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "19.54%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "43.44%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-100 Cr | MCap: \u20b9474 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "0.09% (\u20b90 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TI",
+      "bse_code": "N/A",
+      "sector": "Consumer Defensive",
+      "market_cap_cr": 12952.54,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.20% (\u20b910 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "37.36%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "122.30%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-2,818 Cr | MCap: \u20b912,953 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "3.22% (\u20b9198 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TICL",
+      "bse_code": "N/A",
+      "sector": "Industrials",
+      "market_cap_cr": 98.58,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "1.60% (\u20b91 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "46.13%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "61.38%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-452 Cr | MCap: \u20b999 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "0.69% (\u20b95 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TIGERLOGS",
+      "bse_code": "N/A",
+      "sector": "Industrials",
+      "market_cap_cr": 324.15,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.62% (\u20b94 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "19.30%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "3.80%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-61 Cr | MCap: \u20b9324 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "18.92% (\u20b950 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TIIL",
+      "bse_code": "N/A",
+      "sector": "Industrials",
+      "market_cap_cr": 6169.72,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.49% (\u20b914 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "25.57%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "52.40%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-981 Cr | MCap: \u20b96,170 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "15.12% (\u20b9491 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TIJARIA",
+      "bse_code": "N/A",
+      "sector": "Industrials",
+      "market_cap_cr": 16.16,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "N/A",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "N/A",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "N/A",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "N/A",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "N/A",
+          "threshold": "Net Liquid < MCap",
+          "status": false
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "N/A",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "TIMKEN",
+      "bse_code": "N/A",
+      "sector": "Industrials",
+      "market_cap_cr": 24545.38,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.54% (\u20b919 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "0.39%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "72.53%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-467 Cr | MCap: \u20b924,545 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "2.11% (\u20b978 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TIPSFILMS",
+      "bse_code": "N/A",
+      "sector": "Communication Services",
+      "market_cap_cr": 159.19,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.11% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "77.91%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "0.66%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-208 Cr | MCap: \u20b9159 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "0.33% (\u20b91 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TIPSMUSIC",
+      "bse_code": "N/A",
+      "sector": "Communication Services",
+      "market_cap_cr": 9720.08,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "2.41% (\u20b99 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "1.41%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "11.97%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9134 Cr | MCap: \u20b99,720 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "70.30% (\u20b9254 Cr)",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "TITAN",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 421473.36,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.33% (\u20b9291 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "50.56%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "85.10%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-40,963 Cr | MCap: \u20b9421,473 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "4.65% (\u20b92,819 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TMB",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 11117.23,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "N/A",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "N/A",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "N/A",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "N/A",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "N/A",
+          "threshold": "Net Liquid < MCap",
+          "status": false
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "N/A",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "TNTELE",
+      "bse_code": "N/A",
+      "sector": "Technology",
+      "market_cap_cr": 40.47,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "N/A",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "N/A",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "N/A",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "N/A",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "N/A",
+          "threshold": "Net Liquid < MCap",
+          "status": false
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "N/A",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "TOKYOPLAST",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 99.65,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.02% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "35.63%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "67.49%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-68 Cr | MCap: \u20b9100 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "1.40% (\u20b92 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TOLINS",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 301.02,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.44% (\u20b91 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "2.76%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "67.39%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-27 Cr | MCap: \u20b9301 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "0.48% (\u20b92 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TORNTPHARM",
+      "bse_code": "N/A",
+      "sector": "Healthcare",
+      "market_cap_cr": 195128.71,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.27% (\u20b938 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "33.91%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "147.68%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-24,372 Cr | MCap: \u20b9195,129 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "2.96% (\u20b91,310 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TOTAL",
+      "bse_code": "N/A",
+      "sector": "Industrials",
+      "market_cap_cr": 138.69,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.31% (\u20b92 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "20.85%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "15.84%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-69 Cr | MCap: \u20b9139 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "16.96% (\u20b932 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TOUCHWOOD",
+      "bse_code": "N/A",
+      "sector": "Communication Services",
+      "market_cap_cr": 64.04,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.72% (\u20b91 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "6.16%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "18.44%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b97 Cr | MCap: \u20b964 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "4.32% (\u20b92 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TPHQ",
+      "bse_code": "N/A",
+      "sector": "Industrials",
+      "market_cap_cr": 44.95,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "5.19% (\u20b96 Cr)",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "0.90%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "14.22%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-8 Cr | MCap: \u20b945 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "13.02% (\u20b920 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TRACXN",
+      "bse_code": "N/A",
+      "sector": "Technology",
+      "market_cap_cr": 241.92,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.60% (\u20b91 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "0.00%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "0.46%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b944 Cr | MCap: \u20b9242 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "89.33% (\u20b988 Cr)",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "TRANSWORLD",
+      "bse_code": "N/A",
+      "sector": "Industrials",
+      "market_cap_cr": 358.85,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "1.07% (\u20b96 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "26.44%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "70.28%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-422 Cr | MCap: \u20b9359 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "5.33% (\u20b961 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TRAVELFOOD",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 13932.5,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "1.33% (\u20b922 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "10.74%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "14.65%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9102 Cr | MCap: \u20b913,932 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "38.34% (\u20b9874 Cr)",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "TREEHOUSE",
+      "bse_code": "N/A",
+      "sector": "Consumer Defensive",
+      "market_cap_cr": 28.73,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "2.52% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "3.14%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "15.00%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-11 Cr | MCap: \u20b929 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "0.01% (\u20b90 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TREJHARA",
+      "bse_code": "N/A",
+      "sector": "Technology",
+      "market_cap_cr": 254.75,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.71% (\u20b91 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "5.73%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "101.58%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-78 Cr | MCap: \u20b9255 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "2.70% (\u20b911 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TREL",
+      "bse_code": "N/A",
+      "sector": "Real Estate",
+      "market_cap_cr": 653.06,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.54% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "nan%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "3.79%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b946 Cr | MCap: \u20b9653 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "10.10% (\u20b9139 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TRF",
+      "bse_code": "N/A",
+      "sector": "Industrials",
+      "market_cap_cr": 224.34,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "13.35% (\u20b911 Cr)",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "15.67%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "11.29%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-26 Cr | MCap: \u20b9224 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "68.54% (\u20b9239 Cr)",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "TRIDENT",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 12193.73,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.84% (\u20b956 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "24.26%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "76.03%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-2,251 Cr | MCap: \u20b912,194 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "8.55% (\u20b9644 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TRIGYN",
+      "bse_code": "N/A",
+      "sector": "Technology",
+      "market_cap_cr": 190.35,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.64% (\u20b96 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "1.04%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "19.84%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9289 Cr | MCap: \u20b9190 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": false
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "4.42% (\u20b943 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TRIVENI",
+      "bse_code": "N/A",
+      "sector": "Consumer Defensive",
+      "market_cap_cr": 5365.4,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.30% (\u20b923 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "33.14%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "82.73%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-3,101 Cr | MCap: \u20b95,365 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "0.35% (\u20b923 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TRU",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 55.45,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "2.23% (\u20b92 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "84.61%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "5.39%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-320 Cr | MCap: \u20b955 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "9.88% (\u20b939 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TSFINV",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 9088.09,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.23% (\u20b92 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "3.48%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "10.62%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-515 Cr | MCap: \u20b99,088 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "24.63% (\u20b91,662 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TTL",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 159.89,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.40% (\u20b91 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "35.11%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "60.80%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-101 Cr | MCap: \u20b9160 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "1.96% (\u20b94 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TTML",
+      "bse_code": "N/A",
+      "sector": "Communication Services",
+      "market_cap_cr": 5485.53,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.04% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "1411.66%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "72.61%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-21,286 Cr | MCap: \u20b95,486 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "2.33% (\u20b931 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TVSHLTD",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 23525.89,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.00% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "56.91%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "26.96%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-46,465 Cr | MCap: \u20b923,526 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "1.27% (\u20b9814 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TVSSRICHAK",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 3188.32,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.08% (\u20b93 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "25.22%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "67.93%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-1,832 Cr | MCap: \u20b93,188 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "13.67% (\u20b9416 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TVTODAY",
+      "bse_code": "N/A",
+      "sector": "Communication Services",
+      "market_cap_cr": 527.47,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.31% (\u20b92 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "1.30%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "30.94%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-202 Cr | MCap: \u20b9527 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "11.59% (\u20b9131 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "TVVISION",
+      "bse_code": "N/A",
+      "sector": "Communication Services",
+      "market_cap_cr": 5.46,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.00% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "608.42%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "138.41%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-196 Cr | MCap: \u20b95 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "5.45% (\u20b91 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "UBL",
+      "bse_code": "N/A",
+      "sector": "Consumer Defensive",
+      "market_cap_cr": 32765.09,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.12% (\u20b921 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "13.58%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "49.34%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-4,697 Cr | MCap: \u20b932,765 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "0.20% (\u20b920 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "UCAL",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 316.38,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.29% (\u20b92 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "27.27%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "72.04%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-346 Cr | MCap: \u20b9316 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "4.45% (\u20b930 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "UCOBANK",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 27649.73,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "N/A",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "N/A",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "N/A",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "N/A",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "N/A",
+          "threshold": "Net Liquid < MCap",
+          "status": false
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "N/A",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "UFBL",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 2099.02,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.07% (\u20b91 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "61.59%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "93.04%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-1,088 Cr | MCap: \u20b92,099 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "0.49% (\u20b97 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "UFO",
+      "bse_code": "N/A",
+      "sector": "Communication Services",
+      "market_cap_cr": 223.94,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "1.32% (\u20b96 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "14.62%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "35.99%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-195 Cr | MCap: \u20b9224 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "5.10% (\u20b933 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "UGARSUGAR",
+      "bse_code": "N/A",
+      "sector": "Consumer Defensive",
+      "market_cap_cr": 392.62,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.17% (\u20b93 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "54.97%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "83.10%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-1,071 Cr | MCap: \u20b9393 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "1.11% (\u20b915 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "UGROCAP",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 1133.43,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "3.41% (\u20b966 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "76.61%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "6.56%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-8,782 Cr | MCap: \u20b91,133 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "9.28% (\u20b91,307 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "UJJIVANSFB",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 10614.3,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "N/A",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "N/A",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "N/A",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "N/A",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "N/A",
+          "threshold": "Net Liquid < MCap",
+          "status": false
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "N/A",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "ULTRACEMCO",
+      "bse_code": "N/A",
+      "sector": "Basic Materials",
+      "market_cap_cr": 339027.1,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.30% (\u20b9261 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "16.80%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "90.48%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-55,430 Cr | MCap: \u20b9339,027 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "5.10% (\u20b97,206 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "UMAEXPORTS",
+      "bse_code": "N/A",
+      "sector": "Consumer Defensive",
+      "market_cap_cr": 75.26,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.27% (\u20b94 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "37.01%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "34.95%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-172 Cr | MCap: \u20b975 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "12.32% (\u20b947 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "UMESLTD",
+      "bse_code": "N/A",
+      "sector": "Consumer Defensive",
+      "market_cap_cr": 10.69,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "1.07% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "7.05%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "0.34%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-1 Cr | MCap: \u20b911 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "94.00% (\u20b93 Cr)",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "UMIYA-MRO",
+      "bse_code": "N/A",
+      "sector": "Technology",
+      "market_cap_cr": 176.89,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "2.45% (\u20b93 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "47.72%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "43.72%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-151 Cr | MCap: \u20b9177 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "2.39% (\u20b96 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "UNIDT",
+      "bse_code": "N/A",
+      "sector": "Energy",
+      "market_cap_cr": 303.55,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.27% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "1.05%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "78.70%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-27 Cr | MCap: \u20b9304 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "4.37% (\u20b913 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "UNIINFO",
+      "bse_code": "N/A",
+      "sector": "Communication Services",
+      "market_cap_cr": 11.06,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.12% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "12.80%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "62.31%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-10 Cr | MCap: \u20b911 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "0.26% (\u20b90 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "UNIONBANK",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 149007.98,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "N/A",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "N/A",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "N/A",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "N/A",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "N/A",
+          "threshold": "Net Liquid < MCap",
+          "status": false
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "N/A",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "UNITDSPR",
+      "bse_code": "N/A",
+      "sector": "Consumer Defensive",
+      "market_cap_cr": 95623.16,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "1.15% (\u20b9321 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "2.85%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "29.31%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-2,444 Cr | MCap: \u20b995,623 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "17.13% (\u20b92,478 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "UNITECH",
+      "bse_code": "N/A",
+      "sector": "Real Estate",
+      "market_cap_cr": 1002.04,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "5.01% (\u20b926 Cr)",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "30.35%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "15.18%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-36,318 Cr | MCap: \u20b91,002 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "0.59% (\u20b9149 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "UNITEDPOLY",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 1460.27,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.08% (\u20b91 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "38.97%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "55.23%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-140 Cr | MCap: \u20b91,460 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "4.02% (\u20b911 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "UNITEDTEA",
+      "bse_code": "N/A",
+      "sector": "Consumer Defensive",
+      "market_cap_cr": 197.66,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "1.95% (\u20b92 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "0.00%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "15.47%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b934 Cr | MCap: \u20b9198 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "31.71% (\u20b981 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "UNIVAFOODS",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 14.95,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.00% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "532.36%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "0.00%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-1 Cr | MCap: \u20b915 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "7.72% (\u20b90 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "UNIVPHOTO",
+      "bse_code": "N/A",
+      "sector": "Healthcare",
+      "market_cap_cr": 768.73,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.00% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "0.00%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "0.71%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9259 Cr | MCap: \u20b9769 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "99.07% (\u20b9817 Cr)",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "URJA",
+      "bse_code": "N/A",
+      "sector": "Technology",
+      "market_cap_cr": 396.73,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.99% (\u20b91 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "13.07%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "76.07%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-56 Cr | MCap: \u20b9397 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "9.52% (\u20b924 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "USK",
+      "bse_code": "N/A",
+      "sector": "Industrials",
+      "market_cap_cr": 87.57,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.78% (\u20b92 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "20.98%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "40.95%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-179 Cr | MCap: \u20b988 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "7.04% (\u20b926 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "UTIAMC",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 10239.63,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "3.03% (\u20b951 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "2.79%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "5.79%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b92,137 Cr | MCap: \u20b910,240 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "57.77% (\u20b92,913 Cr)",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "UTKARSHBNK",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 1740.37,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "N/A",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "N/A",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "N/A",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "N/A",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "N/A",
+          "threshold": "Net Liquid < MCap",
+          "status": false
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "N/A",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "UTTAMSUGAR",
+      "bse_code": "N/A",
+      "sector": "Consumer Defensive",
+      "market_cap_cr": 1265.04,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.19% (\u20b94 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "37.26%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "95.20%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-1,038 Cr | MCap: \u20b91,265 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "0.01% (\u20b90 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "UYFINCORP",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 563.68,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.09% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "0.79%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "3.57%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-17 Cr | MCap: \u20b9564 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "15.20% (\u20b964 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VADILALIND",
+      "bse_code": "N/A",
+      "sector": "Consumer Defensive",
+      "market_cap_cr": 5886.83,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.15% (\u20b92 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "18.03%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "74.24%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-370 Cr | MCap: \u20b95,887 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "1.56% (\u20b920 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VAISHALI",
+      "bse_code": "N/A",
+      "sector": "Healthcare",
+      "market_cap_cr": 85.45,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "2.67% (\u20b93 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "15.31%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "4.97%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-53 Cr | MCap: \u20b985 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "1.42% (\u20b92 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VAKRANGEE",
+      "bse_code": "N/A",
+      "sector": "Technology",
+      "market_cap_cr": 505.85,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "2.08% (\u20b95 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "1.22%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "46.99%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-79 Cr | MCap: \u20b9506 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "26.89% (\u20b984 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VARDHACRLC",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 313.9,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.12% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "0.00%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "36.26%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b996 Cr | MCap: \u20b9314 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "54.26% (\u20b9186 Cr)",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "VARDMNPOLY",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 195.74,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.06% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "130.76%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "61.31%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-480 Cr | MCap: \u20b9196 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "2.90% (\u20b98 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VASCONEQ",
+      "bse_code": "N/A",
+      "sector": "Industrials",
+      "market_cap_cr": 705.29,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "1.33% (\u20b913 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "12.69%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "32.96%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-1,109 Cr | MCap: \u20b9705 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "2.17% (\u20b951 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VASWANI",
+      "bse_code": "N/A",
+      "sector": "Basic Materials",
+      "market_cap_cr": 143.45,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.17% (\u20b91 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "54.49%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "84.12%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-354 Cr | MCap: \u20b9143 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "2.63% (\u20b913 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VCL",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 49.61,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "5.06% (\u20b91 Cr)",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "14.29%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "19.40%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-13 Cr | MCap: \u20b950 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "3.58% (\u20b91 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VEDPOWER",
+      "bse_code": "N/A",
+      "sector": "Utilities",
+      "market_cap_cr": 13598.17,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.00% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "39.50%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "76.07%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-9,790 Cr | MCap: \u20b913,598 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "0.30% (\u20b972 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VENTIVE",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 12620.59,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "1.39% (\u20b934 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "24.10%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "90.41%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-3,402 Cr | MCap: \u20b912,621 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "2.70% (\u20b9288 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VERTOZ",
+      "bse_code": "N/A",
+      "sector": "Technology",
+      "market_cap_cr": 263.62,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.27% (\u20b91 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "20.95%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "92.41%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-184 Cr | MCap: \u20b9264 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "1.55% (\u20b97 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VETO",
+      "bse_code": "N/A",
+      "sector": "Industrials",
+      "market_cap_cr": 218.25,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.04% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "5.39%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "39.58%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-106 Cr | MCap: \u20b9218 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "1.56% (\u20b96 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VGL",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 266.79,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.13% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "1.57%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "33.61%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-103 Cr | MCap: \u20b9267 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "10.02% (\u20b918 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VHL",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 1079.51,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.52% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "0.00%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "0.08%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9235 Cr | MCap: \u20b91,080 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "13.65% (\u20b9514 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VHLTD",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 1030.11,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "2.83% (\u20b94 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "47.41%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "85.23%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-254 Cr | MCap: \u20b91,030 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "5.00% (\u20b928 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VIJIFIN",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 223.65,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "3.11% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "21.54%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "4.11%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-10 Cr | MCap: \u20b9224 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "7.06% (\u20b92 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VIKASECO",
+      "bse_code": "N/A",
+      "sector": "Basic Materials",
+      "market_cap_cr": 153.88,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.00% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "5.80%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "19.80%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b956 Cr | MCap: \u20b9154 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "42.87% (\u20b9220 Cr)",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "VIKASLIFE",
+      "bse_code": "N/A",
+      "sector": "Consumer Defensive",
+      "market_cap_cr": 198.77,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.00% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "13.87%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "6.29%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-148 Cr | MCap: \u20b9199 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "61.15% (\u20b9465 Cr)",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "VINEETLAB",
+      "bse_code": "N/A",
+      "sector": "Basic Materials",
+      "market_cap_cr": 75.04,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.13% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "36.32%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "70.79%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-62 Cr | MCap: \u20b975 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "1.13% (\u20b91 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VINNY",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 46.99,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "2.00% (\u20b92 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "13.15%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "43.32%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-40 Cr | MCap: \u20b947 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "9.84% (\u20b912 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VINYLINDIA",
+      "bse_code": "N/A",
+      "sector": "Basic Materials",
+      "market_cap_cr": 453.06,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.06% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "0.21%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "14.36%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-43 Cr | MCap: \u20b9453 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "24.90% (\u20b958 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VIPCLOTHNG",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 134.47,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.22% (\u20b91 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "21.23%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "79.21%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-125 Cr | MCap: \u20b9134 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "2.49% (\u20b98 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VIPULLTD",
+      "bse_code": "N/A",
+      "sector": "Real Estate",
+      "market_cap_cr": 99.94,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "16.13% (\u20b914 Cr)",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "7.31%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "39.17%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-741 Cr | MCap: \u20b9100 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "10.21% (\u20b9114 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VIRINCHI",
+      "bse_code": "N/A",
+      "sector": "Technology",
+      "market_cap_cr": 128.82,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.23% (\u20b91 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "32.15%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "91.44%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-360 Cr | MCap: \u20b9129 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "0.00% (\u20b90 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VISACHROME",
+      "bse_code": "N/A",
+      "sector": "Basic Materials",
+      "market_cap_cr": 415.65,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.13% (\u20b91 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "73.16%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "86.39%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-752 Cr | MCap: \u20b9416 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "0.64% (\u20b93 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VISHAL",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 329.32,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.05% (\u20b91 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "22.02%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "17.75%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-377 Cr | MCap: \u20b9329 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "8.54% (\u20b987 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VISHWARAJ",
+      "bse_code": "N/A",
+      "sector": "Consumer Defensive",
+      "market_cap_cr": 86.26,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.00% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "50.81%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "91.00%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-573 Cr | MCap: \u20b986 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "0.69% (\u20b96 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VISL",
+      "bse_code": "N/A",
+      "sector": "Basic Materials",
+      "market_cap_cr": 8335.37,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.00% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "91.06%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "64.55%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-24,256 Cr | MCap: \u20b98,335 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "4.57% (\u20b9871 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VITAL",
+      "bse_code": "N/A",
+      "sector": "Basic Materials",
+      "market_cap_cr": 118.53,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.64% (\u20b91 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "28.26%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "60.68%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-118 Cr | MCap: \u20b9119 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "3.17% (\u20b97 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VIVIDHA",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 13.46,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "8.25% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "104.74%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "63.23%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-6 Cr | MCap: \u20b913 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "4.92% (\u20b90 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VIVIMEDLAB",
+      "bse_code": "N/A",
+      "sector": "Healthcare",
+      "market_cap_cr": 48.84,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.00% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "52.73%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "55.23%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-956 Cr | MCap: \u20b949 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "0.84% (\u20b96 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VLEGOV",
+      "bse_code": "N/A",
+      "sector": "Technology",
+      "market_cap_cr": 74.29,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "2.89% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "0.00%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "4.98%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-0 Cr | MCap: \u20b974 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "85.14% (\u20b940 Cr)",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "VLSFINANCE",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 660.14,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "7.54% (\u20b93 Cr)",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "0.01%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "2.85%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b924 Cr | MCap: \u20b9660 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "41.55% (\u20b9916 Cr)",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "VMSTMT",
+      "bse_code": "N/A",
+      "sector": "Basic Materials",
+      "market_cap_cr": 186.07,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.12% (\u20b91 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "44.46%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "86.63%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-291 Cr | MCap: \u20b9186 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "2.02% (\u20b910 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VOGL",
+      "bse_code": "N/A",
+      "sector": "Basic Materials",
+      "market_cap_cr": 9975.12,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.00% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "16.58%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "45.22%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-6,897 Cr | MCap: \u20b99,975 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "38.50% (\u20b913,760 Cr)",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "VOLTAMP",
+      "bse_code": "N/A",
+      "sector": "Industrials",
+      "market_cap_cr": 9444.33,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "1.70% (\u20b937 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "0.03%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "30.52%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-125 Cr | MCap: \u20b99,444 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "24.00% (\u20b9484 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VPRPL",
+      "bse_code": "N/A",
+      "sector": "Industrials",
+      "market_cap_cr": 265.17,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.74% (\u20b96 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "34.55%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "55.28%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-1,249 Cr | MCap: \u20b9265 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "3.73% (\u20b970 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VRAJ",
+      "bse_code": "N/A",
+      "sector": "Basic Materials",
+      "market_cap_cr": 414.59,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.27% (\u20b92 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "8.60%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "74.96%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-65 Cr | MCap: \u20b9415 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "1.78% (\u20b99 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VSTL",
+      "bse_code": "N/A",
+      "sector": "Basic Materials",
+      "market_cap_cr": 180.48,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.15% (\u20b92 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "43.91%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "70.91%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-226 Cr | MCap: \u20b9180 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "5.54% (\u20b924 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "VSTTILLERS",
+      "bse_code": "N/A",
+      "sector": "Industrials",
+      "market_cap_cr": 2750.36,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.15% (\u20b92 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "0.14%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "26.68%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9411 Cr | MCap: \u20b92,750 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "47.09% (\u20b9633 Cr)",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "WATERBASE",
+      "bse_code": "N/A",
+      "sector": "Consumer Defensive",
+      "market_cap_cr": 170.35,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.38% (\u20b91 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "23.53%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "72.09%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-100 Cr | MCap: \u20b9170 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "3.89% (\u20b910 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "WEALTH",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 850.91,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "4.05% (\u20b93 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "0.00%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "16.44%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-9 Cr | MCap: \u20b9851 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "5.80% (\u20b910 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "WEIZMANIND",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 91.24,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.06% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "6.65%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "42.48%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-26 Cr | MCap: \u20b991 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "1.69% (\u20b92 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "WELINV",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 704.49,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.49% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "0.00%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "0.00%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9671 Cr | MCap: \u20b9704 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "198.47% (\u20b91,494 Cr)",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "WENDT",
+      "bse_code": "N/A",
+      "sector": "Industrials",
+      "market_cap_cr": 1264.9,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.08% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "0.06%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "64.02%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b924 Cr | MCap: \u20b91,265 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "15.98% (\u20b949 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "WESTLIFE",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 9127.46,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.37% (\u20b910 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "63.77%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "88.61%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-2,093 Cr | MCap: \u20b99,127 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "6.30% (\u20b9178 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "WILLAMAGOR",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 22.79,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.06% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "139.56%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "0.02%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-617 Cr | MCap: \u20b923 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "49.77% (\u20b9197 Cr)",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "WIPL",
+      "bse_code": "N/A",
+      "sector": "Basic Materials",
+      "market_cap_cr": 135.8,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.11% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "13.02%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "65.09%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-25 Cr | MCap: \u20b9136 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "6.30% (\u20b94 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "WONDERLA",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 3079.33,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "2.46% (\u20b913 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "0.32%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "75.05%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9274 Cr | MCap: \u20b93,079 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "21.05% (\u20b9410 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "WORTHPERI",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 212.91,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.96% (\u20b93 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "14.93%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "70.39%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-39 Cr | MCap: \u20b9213 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "11.47% (\u20b932 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "WSI",
+      "bse_code": "N/A",
+      "sector": "Industrials",
+      "market_cap_cr": 504.55,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "4.50% (\u20b94 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "12.68%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "12.05%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-44 Cr | MCap: \u20b9505 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "19.24% (\u20b9104 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "XELPMOC",
+      "bse_code": "N/A",
+      "sector": "Technology",
+      "market_cap_cr": 107.49,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "2.37% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "0.81%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "3.82%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-4 Cr | MCap: \u20b9107 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "91.48% (\u20b978 Cr)",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "XTGLOBAL",
+      "bse_code": "N/A",
+      "sector": "Technology",
+      "market_cap_cr": 351.39,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.15% (\u20b91 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "17.39%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "65.39%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-64 Cr | MCap: \u20b9351 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "14.55% (\u20b942 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "YASHO",
+      "bse_code": "N/A",
+      "sector": "Basic Materials",
+      "market_cap_cr": 4369.85,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.15% (\u20b91 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "48.10%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "79.13%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-708 Cr | MCap: \u20b94,370 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "1.26% (\u20b915 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "YESBANK",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 66238.24,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "N/A",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "N/A",
+          "threshold": "< 5.0%",
+          "status": false
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "N/A",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "N/A",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "N/A",
+          "threshold": "Net Liquid < MCap",
+          "status": false
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "N/A",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "ZEEL",
+      "bse_code": "N/A",
+      "sector": "Communication Services",
+      "market_cap_cr": 5239.63,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "1.32% (\u20b9107 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "1.86%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "54.83%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9161 Cr | MCap: \u20b95,240 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "13.68% (\u20b91,945 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "ZEELEARN",
+      "bse_code": "N/A",
+      "sector": "Consumer Defensive",
+      "market_cap_cr": 166.66,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "3.61% (\u20b916 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "23.79%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "15.84%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-1,301 Cr | MCap: \u20b9167 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "0.37% (\u20b96 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "ZEEMEDIA",
+      "bse_code": "N/A",
+      "sector": "Communication Services",
+      "market_cap_cr": 386.05,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.28% (\u20b92 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "9.53%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "58.85%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-641 Cr | MCap: \u20b9386 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "1.58% (\u20b914 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "ZENITHEXPO",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 81.48,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "3.52% (\u20b92 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "2.16%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "35.29%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b92 Cr | MCap: \u20b981 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "25.23% (\u20b925 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "ZENITHSTL",
+      "bse_code": "N/A",
+      "sector": "Basic Materials",
+      "market_cap_cr": 65.02,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.17% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "129.06%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "30.78%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-402 Cr | MCap: \u20b965 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "0.29% (\u20b90 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "ZODIACLOTH",
+      "bse_code": "N/A",
+      "sector": "Consumer Cyclical",
+      "market_cap_cr": 186.14,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": true,
+      "failure_reason": "",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.38% (\u20b91 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "31.25%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "59.38%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-142 Cr | MCap: \u20b9186 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "6.01% (\u20b921 Cr)",
+          "threshold": "< 33.0%",
+          "status": true
+        }
+      }
+    },
+    {
+      "ticker": "ZSARACOM",
+      "bse_code": "N/A",
+      "sector": "Financial Services",
+      "market_cap_cr": 962.99,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "0.00% (\u20b90 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "0.01%",
+          "threshold": "< 33.0%",
+          "status": true
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "0.01%",
+          "threshold": ">= 20.0%",
+          "status": false
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9276 Cr | MCap: \u20b9963 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "90.07% (\u20b91,097 Cr)",
+          "threshold": "< 33.0%",
+          "status": false
+        }
+      }
+    },
+    {
+      "ticker": "ZUARIIND",
+      "bse_code": "N/A",
+      "sector": "Industrials",
+      "market_cap_cr": 632.46,
+      "financial_date": "31 Mar 2026",
+      "is_compliant": false,
+      "failure_reason": "Criteria breach",
+      "metrics": {
+        "Criteria 1: Core Business": {
+          "metric": "0.00%",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 2: Impermissible Income": {
+          "metric": "3.32% (\u20b935 Cr)",
+          "threshold": "< 5.0%",
+          "status": true
+        },
+        "Criteria 3: Debt / Assets": {
+          "metric": "36.27%",
+          "threshold": "< 33.0%",
+          "status": false
+        },
+        "Criteria 4: Illiquid / Assets": {
+          "metric": "21.28%",
+          "threshold": ">= 20.0%",
+          "status": true
+        },
+        "Criteria 5: Net Liquid < MCap": {
+          "metric": "Net Liq: \u20b9-3,444 Cr | MCap: \u20b9632 Cr",
+          "threshold": "Net Liquid < MCap",
+          "status": true
+        },
+        "Criteria 6: Non-Compliant Inv": {
+          "metric": "44.05% (\u20b93,155 Cr)",
+          "threshold": "< 33.0%",
+          "status": false
         }
       }
     }
